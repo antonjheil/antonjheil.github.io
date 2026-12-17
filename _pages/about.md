@@ -13,8 +13,5 @@ My research interests are in Development, Labour, and Environmental Economics. I
 
 I hold a PhD in Economics from the LSE, an MA in Economics from UC Berkeley, and a BA in Philosophy and Economics from the University of Bayreuth. 
 
-# You can learn more about my <a href="https://antonjheil.github.io/publications/">research here</a> and in my <a href="https://scholar.google.com/citations?user=XTGAa9wAAAAJ&hl=en">Google Scholar</a> profile. Find my <a href="https://antonjheil.github.io/cv.pdf">CV here</a>.
-
 Contact me: <a href="mailto:anton.heil@economics.ox.ac.uk">anton.heil@economics.ox.ac.uk</a>
-# <a href="mailto:j.heil@lse.ac.uk">j.heil@lse.ac.uk</a>
 <br>
